@@ -2,3 +2,4 @@
 *.h-- linguist-vendored
 *.hc linguist-language=HolyC
 *.fe linguist-language=Swift
+*.blood linguist-language=Rust

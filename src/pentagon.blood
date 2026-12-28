@@ -1,0 +1,42 @@
+// compiler used: blood v0.0.25
+namespace pentagon
+
+
+
+fn println(s: str)
+needs { std.sys.Stdio }
+fails { std.sys.IoError }
+{
+    std.sys.Stdio.write_out("$s\n")?
+}
+
+fn random_range(min: u64, max: u64) -> u64
+needs { std.sys.Random }
+fails { std.os.Errno }
+{
+    min + std.rand.below(std.rand.Bound(max - min + 1))?
+}
+
+
+pub fn main()
+needs { std.sys.Stdio, std.sys.Random, std.sys.Clock }
+fails { std.sys.IoError, std.os.Errno }
+{
+    let progress: u64 = 0
+
+    while progress < 100 {
+        let limit = std.num.min(progress + 20, 100)
+        progress = random_range(progress + 1, limit)?
+
+        println("Pentagon hack progress: $progress%")?
+
+        std.time.sleep(std.time.seconds(1))
+    }
+
+    if random_range(1, 30)? > 20 {
+        println("Pentagon hack: Completed successfully.")?
+        
+    } else {
+        println("Pentagon hack: Failed.")?
+    }
+}
