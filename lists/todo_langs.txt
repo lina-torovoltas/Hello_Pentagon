@@ -38,6 +38,7 @@ Scheme
 Seed7
 Swift
 TypeScript
+Julia
 V
 Vala
 Yasm
