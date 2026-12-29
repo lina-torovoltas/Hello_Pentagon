@@ -10,7 +10,6 @@ CoffeeScript
 Common Lisp
 Crystal
 Dart
-El-Lang: DelfinIbnKadafi/El-Language
 Erlang
 F#
 Fasm

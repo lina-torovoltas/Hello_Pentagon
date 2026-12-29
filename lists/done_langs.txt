@@ -18,3 +18,4 @@ Sphinx C-- https://github.com/KolibriOS/cminusminus
 Zig
 Haskell
 Mojo
+El-Lang: DelfinIbnKadafi/El-Language

@@ -1,0 +1,16 @@
+// compiler used: https://github.com/DelfinIbnKadafi/El-Language ver 0.8.5
+var int progress = 0;
+
+
+while(progress < 100)  =
+    var int limit = min(progress + 20, 100);
+    progress = random(progress + 1, limit);
+
+    print "Pentagon hack progress: %d%%", progress;
+
+    // sleep(1) is not supported
+
+if(random(1, 30) > 20) =
+    print "Pentagon hack: Completed successfully.";
+else =
+    print "Pentagon hack: Failed.";
