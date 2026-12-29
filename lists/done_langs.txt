@@ -1,7 +1,10 @@
 Basic
+Bash
+Blood
 C
 C3
 D
+Factor
 Ferra https://ferra-0.github.io/main
 Go
 Hare
@@ -15,4 +18,3 @@ Sphinx C-- https://github.com/KolibriOS/cminusminus
 Zig
 Haskell
 Mojo
-Blood

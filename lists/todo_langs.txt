@@ -1,7 +1,6 @@
 1C
 Ada
 Algol
-Bash
 Beef
 C#
 C++ - WIP
@@ -14,7 +13,6 @@ Dart
 El-Lang: DelfinIbnKadafi/El-Language
 Erlang
 F#
-Factor
 Fasm
 Forth
 Fortran
