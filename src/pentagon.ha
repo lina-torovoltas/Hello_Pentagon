@@ -1,31 +1,28 @@
 use fmt;
-use crypto::random;
+use math::random;
 use time;
-use endian;
 
 
+
+let rng: random::random = 0;
 
 fn random_range(min: i64, max: i64) i64 = {
-    let buf: [8]u8 = [0...];
-    random::buffer(buf);
-
-    const value = endian::legetu64(buf);
-
-    return min + (value % ((max - min + 1): u64)): i64;
+	return min + random::u64n(&rng, (max - min + 1): u64): i64;
 };
 
 
 export fn main() void = {
-    let progress: u8 = 0;
+    rng = random::init(time::now(time::clock::REALTIME).nsec: u64);
+    let progress: i64 = 0;
 
     for (progress < 100) {
-        let limit: u8 = progress + 20;
+        let limit: i64 = progress + 20;
 
         if (limit > 100) {
             limit = 100;
         };
 
-        progress = random_range((progress + 1): i64, limit: i64): u8;
+        progress = random_range(progress + 1, limit);
 
         fmt::printfln("Pentagon hack progress: {}%", progress)!;
 

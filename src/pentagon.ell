@@ -1,4 +1,4 @@
-// compiler used: https://github.com/DelfinIbnKadafi/El-Language ver 0.8.5
+// compiler used: https://github.com/DelfinIbnKadafi/El-Language commit f2082b0
 var int progress = 0;
 
 
@@ -8,7 +8,7 @@ while(progress < 100)  =
 
     print "Pentagon hack progress: %d%%", progress;
 
-    // sleep(1) is not supported
+    sleep(1000);
 
 if(random(1, 30) > 20) =
     print "Pentagon hack: Completed successfully.";

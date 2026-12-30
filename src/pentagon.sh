@@ -1,4 +1,4 @@
-function rand_range {
+function random_range {
     local min=$1
     local max=$2
     
@@ -15,14 +15,14 @@ while (( progress < 100 )); do
         limit=100
     fi
 
-    progress=$( rand_range $(( progress + 1 )) $limit )
+    progress=$( random_range $(( progress + 1 )) $limit )
 
     echo "Pentagon hack progress: $progress%"
 
     sleep 1
 done
 
-if (( $( rand_range 1 30 ) > 20 )); then
+if (( $( random_range 1 30 ) > 20 )); then
     echo "Pentagon hack: Completed successfully."
     
 else
