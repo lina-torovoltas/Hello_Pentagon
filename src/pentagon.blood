@@ -24,8 +24,8 @@ fails { std.os.Errno }
 }
 
 
-// if i had written this function declaration like in the docs,
-// such code would hardly be readable
+// if i had written this fn decl like in the docs,
+// it'd hardly be readable 
 
 // i mean with needs and fails mixed on one line,
 // so i put them on separate lines
