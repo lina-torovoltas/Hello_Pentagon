@@ -19,3 +19,4 @@ Zig
 Haskell
 Mojo
 El-Lang: DelfinIbnKadafi/El-Language
+Julia
